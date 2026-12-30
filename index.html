@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<title>高中數學公式地圖</title>
+<meta name="claude:search" content="高中數學公式地圖，學測前複習用，共 15 個單元：數與式、直線與圓、多項式、數列與級數、排列組合、機率、數據分析、三角比、三角函數、指對數函數、平面向量、空間向量、空間中的平面與直線、矩陣、數B補充，最後附手寫題示範和會用到的國中內容。每單元先列必背公式與目錄，再一張一個主題，有公式、圖表、什麼時候用、解題步驟、短例和易錯，標出數A、數B 必看的張和學測考法。可以換單元、換數字、把公式和解法遮住自我測驗、下載 A4 PDF。手機由上往下排，平板和電腦看整張，也稱公式表、重點整理。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--m:#0B6B63;--ml:#E9F4F2;--a:#8A5A00;--al:#FFF7E2;--r:#B42318;--rl:#FEF3F1;--g:#1B7F3B;--ink:#1d2b36;--ln:#D3E3E0;--sub:#4a5963;--bg:#F2F6F5}
+[data-u="1"],[data-u="3"],[data-u="4"],[data-u="14"]{--m:#0B6B63;--ml:#E9F4F2;--ln:#D3E3E0;--bg:#F2F6F5}
+[data-u="2"],[data-u="11"],[data-u="12"],[data-u="13"],[data-u="15"]{--m:#1F4E8C;--ml:#EAF0F8;--ln:#D3DFEE;--bg:#F3F6FB}
+[data-u="5"],[data-u="6"],[data-u="7"]{--m:#7A4A22;--ml:#F4EBE4;--ln:#E3D5C9;--bg:#F8F4F1;--al:#FFF3CF}
+[data-u="8"],[data-u="9"],[data-u="10"]{--m:#6B3FA0;--ml:#F1EBF8;--ln:#DED2EC;--bg:#F7F4FB}
+[data-u="16"]{--m:#3E4F5C;--ml:#EDF1F4;--ln:#D5DCE2;--bg:#F4F6F8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip;padding-bottom:calc(54px + env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
+a{color:var(--m)}p{margin:0}h1,h2,h3,h4{margin:0;line-height:1.4}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #C77700;outline-offset:2px}
+.side{display:none}
+main{padding:12px 12px 8px;min-height:60vh}#wait{background:#fff;border-radius:14px;padding:44px 18px;text-align:center;color:var(--sub)}#wait[hidden],#again[hidden]{display:none}#again{margin-top:16px;min-height:48px;padding:0 24px;border:0;border-radius:12px;background:var(--m);color:#fff;font-weight:700}
+article{margin-bottom:40px}.js article{display:none;margin:0}.js article.on{display:block}
+article>header{display:flex;align-items:center;gap:12px;background:var(--m);color:#fff;border-radius:14px;padding:12px 14px}
+.no{flex:none;width:42px;height:42px;border-radius:10px;background:#fff;color:var(--m);font-size:21px;line-height:42px;font-weight:700;text-align:center}
+header>div:nth-child(2){flex:1}header p{font-size:14px;color:#fff;opacity:.88;line-height:1.4}h2{font-size:21px;line-height:1.3;text-wrap:balance}
+.tags{display:flex;flex-direction:column;gap:4px;align-items:flex-end;font-size:14px;line-height:1.5;white-space:nowrap}.tags .A,.tags .B{background:#fff;border-radius:12px;padding:0 9px;font-weight:700;color:#1F5FA8}.tags .B{color:#9A4206}
+.grid,.col{display:contents}.js article.on,article{--gap:12px}
+.grid{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.k-f{order:1}.k-w{order:2}.k-g{order:3}.k-s{order:4}.k-e{order:5}.k-r{order:6}.k-f~.k-v{order:7}.k-v~.lg{order:8}
+.bx{background:#fff;border-radius:14px;padding:16px;scroll-margin-top:10px}
+.bx h3{font-size:19px;color:var(--m);margin-bottom:8px;padding-left:12px;border-left:5px solid currentColor;line-height:1.3}
+.bx h3 span{font-size:15px!important}
+.k-w,.k-v{background:var(--al)}.k-w h3,.k-v h3{color:var(--a)}.k-r{background:var(--rl)}.k-r h3{color:var(--r)}
+.cd,small{font-size:15px;color:var(--sub)}.cd{margin-bottom:4px}
+.f2{position:relative;padding:12px 0;border-top:1px solid var(--ln)}h3+.f2{border:0}.f2:last-child{padding-bottom:0}
+.f2 b{display:block;font-size:15px;color:var(--m);line-height:1.5;margin-bottom:3px}.f2>div{font-size:17px;line-height:1.75}.f2>div .m{font-size:1.12em}.f2>div small .m{font-size:1em}
+.m{max-width:100%;fill:currentColor;overflow:visible}
+.w1,.st{position:relative;padding-left:36px;margin-bottom:10px;line-height:1.6}.w1:last-child,.st:last-child{margin:0}.w1 .ar{position:absolute;left:2px;top:5px;width:20px;height:17px}.st i{position:absolute;left:0;top:1px;width:25px;height:25px;border-radius:50%;background:var(--m);color:#fff;font-weight:700;font-size:15px;line-height:25px;font-style:normal;text-align:center}
+.k-e p{margin-bottom:9px;line-height:1.75}.k-e p:last-child{margin:0}.lv{background:var(--ml);color:var(--m);font-weight:700;font-size:15px;border-radius:6px;padding:2px 9px;margin-right:8px}.q{font-weight:700}.sol{padding-left:14px;border-left:2px solid var(--ln)}.q2{border-top:1px dashed var(--ln);padding-top:10px}
+.er{padding:11px 0;border-top:1px solid #f3cfca}h3+.er{border:0;padding-top:2px}.er:last-child{padding-bottom:0}.ew,.eg{display:block;position:relative;padding-left:26px;line-height:1.7}.ew{color:var(--r)}.eg{color:var(--g)}.er .ic{position:absolute;left:0;top:7px;width:15px;height:15px}
+.fg{font-size:15px;text-align:center;color:var(--sub);margin-bottom:12px}.fg:last-child{margin:0}div.fg>svg{width:100%!important;height:auto!important;max-width:350px}.fg text,.fg tspan{font-family:inherit}
+.tb{border-collapse:collapse;width:100%;margin-bottom:14px}.tb:last-child{margin:0}.tb td,.tb th{border:0;border-bottom:1px solid var(--ln);text-align:center;padding:9px 4px}.tb td{height:auto!important}.tb th{background:var(--ml);color:var(--m);font-size:15px}
+.vv{display:flex;gap:12px;min-height:46px;align-items:center;color:var(--ink);text-decoration:none;border-top:1px solid #F0E2BC}h3+.vv{border:0}.vv b{color:var(--a);min-width:24px;text-align:center}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:12px}.pn a{flex:0 1 50%;background:#fff;border-radius:14px;padding:10px 14px;text-decoration:none;font-weight:700;line-height:1.45}.pn a+a,.pn span+a{text-align:right}.pn small{display:block;font-weight:400}
+@media(max-width:1139px){.js .pn{display:none}}
+footer{padding:10px 18px 16px;font-size:15px;color:var(--sub)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;justify-content:center;background:#fff;border-top:1px solid var(--ln);padding:0 4px env(safe-area-inset-bottom)}
+.dock button{flex:none;width:60px;min-height:44px;padding:0;border:0;background:none;color:var(--m);font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;gap:9px}.dock #toc{flex:0 1 420px;white-space:nowrap}.dock svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.dock #toc svg{width:18px;height:18px}.dock button:disabled{color:#B4BDC3;cursor:default}
+html:not(.js) .dock,html:not(.js) .us{display:none}
+dialog{border:0;border-radius:18px;padding:16px;width:min(560px,calc(100vw - 24px));max-height:85vh;overflow:auto;color:var(--ink);margin:auto auto 56px}dialog::backdrop{background:rgba(16,30,42,.45)}
+.dh{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.dh h2{font-size:19px}.dh button{min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--ml);color:var(--m);font-weight:700}
+/* 目錄：電腦左欄和手機視窗同一種排法。單元兩欄、照順序，每格一樣高，不折行；下面是目前單元的各張 */
+.us{display:grid;grid-template-columns:1fr 1fr;gap:2px 4px}.us button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 6px;border:0;border-radius:9px;background:none;color:var(--m);font-size:16px;line-height:1.2;text-align:left;white-space:nowrap}.us button b{flex:none;width:20px;text-align:right}.us button:hover{background:#EEF1F4}.us button[aria-pressed=true]{background:var(--m);color:#fff;font-weight:700}
+.dl{background:#fff;border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.dl button{min-height:48px;padding:0 20px;border:0;border-radius:12px;background:var(--m);color:#fff;font-weight:700;font-size:16px}.dl button[aria-busy=true]{opacity:.7}.dl button[hidden]{display:none}.dl p{font-size:15px;color:var(--sub)}html:not(.js) .dl{display:none}
+.lg{background:#fff;border-radius:14px;padding:12px 16px;font-size:15px;color:var(--sub);line-height:1.5;display:grid;gap:10px}.lg div{display:flex;flex-wrap:wrap;gap:4px 14px}.lg b{flex:0 0 100%;color:var(--ink)}.lg span{white-space:nowrap}.lg i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:6px;vertical-align:-1px}dialog .lg{padding:12px 4px 0;border-top:1px solid var(--ln);border-radius:0;margin-top:10px}.js .ul:not(.on){display:none}
+.list{border-top:1px solid #D5DCE2;margin-top:10px;padding-top:10px}.ul::before{content:attr(data-t);display:block;padding:0 8px 4px;font-size:17px;font-weight:700;color:var(--m);line-height:1.5}.list a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 8px;border-radius:9px;text-decoration:none;color:var(--ink);font-size:16px;line-height:1.3;white-space:nowrap}.list a b{flex:none;width:18px;text-align:center;color:var(--m)}.list a span:nth-child(2){flex:1}.list a:hover{background:#EEF1F4}.list a[aria-current]{background:var(--ml);color:var(--m);font-weight:700}.list .lk{padding:0 6px;font-size:12.5px!important}#dlg{padding-top:0}#dlg .dh{position:sticky;top:0;z-index:1;background:#fff;margin:0 -16px 6px;padding:12px 16px 8px}#dlg .list a{scroll-margin:76px 0 14px}
+.t .f2,.t .vs{cursor:pointer}.t .f2:not(.see)>div,.t .vs:not(.see) .sol{visibility:hidden}.t .f2:not(.see)::after,.t .vs:not(.see)::after{content:"點一下看公式";position:absolute;left:0;right:0;bottom:8px;height:40px;line-height:40px;border-radius:10px;background:var(--ml);color:var(--m);font-size:15px;font-weight:700;text-align:center}.t .vs{position:relative}.t .vs:not(.see)::after{content:"點一下看解法";bottom:0}
+.k-e,.k-g,.k-f{position:relative}.k-f:has(.hid) h3{padding-right:96px}.k-e h3,.k-g h3{min-height:26px;margin-bottom:12px}.vs[hidden],.gs[hidden]{display:none}
+.chg{position:absolute;right:10px;top:7px;width:84px;min-height:44px;padding:0;border:0;background:none;color:var(--m);font-size:15px;font-weight:700}.chg::before{content:"";position:absolute;inset:5px 0;border-radius:18px;background:var(--ml);z-index:-1}.chg{z-index:0}.chg:active::before{background:var(--ln)}
+html:not(.js) .chg{display:none}
+.lk{flex:none;display:inline-block;background:#FFD23F;color:#3a2a00;border-radius:7px;padding:1px 8px;font-size:13px!important;font-weight:700;line-height:1.5;white-space:nowrap}header .mk{opacity:1;margin-top:5px;line-height:1}
+.oa,.mb{display:inline-block;font-style:normal;font-size:12.5px;line-height:1.35;border:1.5px solid #1F5FA8;color:#1F5FA8;border-radius:9px;padding:0 7px;margin-left:7px;font-weight:700;white-space:nowrap}.mb{border-color:#8A5A00;color:#8A5A00}.f2.sh .oa,.f2.sh .mb{display:table;margin:2px 0}.vv .lk{margin-left:8px}
+.kx{margin-top:12px;padding-top:11px;border-top:1.5px dashed #D9BE7C;line-height:1.7}.kx p{margin-bottom:5px;line-height:1.9}.kx i{display:inline-block;font-style:normal;font-weight:700;font-size:13px;line-height:1.6;border-radius:7px;padding:0 7px;border:1.5px solid #8A5A00;color:#8A5A00;margin-right:6px;background:#fff}.kx i:first-child{background:#8A5A00;color:#fff}.kx small{font-size:13px}
+.xl{border:0;background:none;margin:0;padding:0;font:inherit;color:inherit;text-align:left;position:relative}.xu{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1.5px no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:2px}#xt .xu{background:none}#xt .m{margin:0 .12em}.xl::before{content:"";position:absolute;inset:-11px -8px -11px -4px}.xl:hover,.xl:active{color:#C77700}.f2 .xl{line-height:1.45}.f2.sh .xl{text-wrap:balance}
+.xi{width:14px;height:14px;margin-left:4px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.t .f2 .xl,.t .vs .xl{pointer-events:none}.t .f2 .xu,.t .vs .xu{background:none}.t .f2 .xi,.t .vs .xi{display:none}
+#xd{padding:0;width:100%;max-width:100%;max-height:88vh;max-height:88dvh;margin:auto 0 0;border-radius:18px 18px 0 0;overscroll-behavior:contain;line-height:1.7}
+#xd .dh{position:sticky;top:0;z-index:2;background:#fff;margin:0;padding:10px 10px 8px 16px;gap:12px;border-bottom:1px solid var(--ln)}#xd .dh h2{font-size:19px;color:var(--m);line-height:1.35}#xd .dh button{flex:none}
+.xb{padding:14px 16px calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px;min-height:150px;align-content:start}.xb>h3{font-size:17px;color:var(--m);line-height:1.4}.xb>*+h3{border-top:1px solid var(--ln);padding-top:14px;margin-top:6px}.xb .fg{margin:0}.xb div.fg>svg{max-width:400px}.xb p.fg{margin-top:8px}.xb .tb{margin:0}
+.nb{white-space:nowrap}.say{font-weight:700;font-size:18px;line-height:1.6}
+.xe,.xw{background:var(--ml);border-radius:12px;padding:12px 14px;display:grid;gap:7px}.xe .lv{background:var(--m);color:#fff}.xe .tb{background:#fff;margin-top:4px}.xe .tb td{padding:9px 3px}.xw>b{color:var(--m);font-size:15px}
+.xn{background:var(--rl);border-radius:12px;padding:10px 14px}.xn b{color:var(--r);margin-right:8px}
+.qk{font-size:15px;color:var(--sub)}.op{list-style:none;margin:0;padding:0;display:grid;gap:9px}.op li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 6px}.op li>b{color:var(--m)}.op .y,.op .n{margin-right:8px;color:var(--g)}.op .n{color:var(--r)}
+.sa{min-height:48px;border:0;border-radius:12px;background:var(--m);color:#fff;font-weight:700}.sa[aria-expanded=true]{background:var(--ml);color:var(--m)}.qa{display:grid;gap:10px}.qa[hidden]{display:none}.qa .op{border-top:1px solid var(--ln);padding-top:12px}
+.xr{justify-self:start;min-height:48px;padding:0 24px;border:0;border-radius:12px;background:var(--m);color:#fff;font-weight:700}
+@media(max-width:1139px){html:has(#xd[open]){overflow:hidden}}
+@media(min-width:700px){#xd{width:min(580px,calc(100vw - 48px));margin:auto;border-radius:18px}#xd .dh{padding:14px 14px 12px 24px}.xb{padding:18px 24px 26px;gap:14px}#xd .dh h2{font-size:21px}}
+.k-f:has(.f2.sh .xl) .f2.sh{grid-template-columns:100px minmax(0,1fr);gap:0 8px}.t .k-f:has(.f2.sh .xl) .f2.sh:not(.see)::after{left:108px}
+@media(max-width:1139px){.f2.sh .xl{font-size:13.5px}.f2.sh .xi{width:13px;height:13px;margin-left:3px}}
+@media(max-width:375px){.k-f:has(.f2.sh .xl) .f2.sh{grid-template-columns:91px minmax(0,1fr);gap:0 2px}.f2.sh .xl{font-size:13px}.f2.sh .xi{width:11px;height:11px;margin-left:1px}.t .k-f:has(.f2.sh .xl) .f2.sh:not(.see)::after{left:93px}}
+@media(min-width:1140px){.two .f2:not(.sh) b br{display:inline}.k-f:has(.f2.sh .xl) .f2.sh,.k-f:has(.xl) .f2{grid-template-columns:126px minmax(0,1fr);gap:0}.t .k-f:has(.xl) .f2:not(.see)::after,.t .k-f:has(.f2.sh .xl) .f2.sh:not(.see)::after{left:126px}.t .grid:not(.two)>.k-f:has(.xl) .f2:not(.see)::after{left:0}}
+.how{list-style:none;margin:0;padding:12px 16px;background:#fff;border-radius:14px;display:grid;gap:7px;counter-reset:h;line-height:1.5;font-size:16px}.how li{counter-increment:h;position:relative;padding-left:34px}.how li::before{content:counter(h);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--m);color:#fff;font-weight:700;font-size:14px;line-height:24px;text-align:center}
+.hid[aria-pressed=true]{color:#fff}.hid[aria-pressed=true]::before{background:var(--m)!important}
+.k-e .src{font-size:14px;color:var(--sub);margin-bottom:4px;line-height:1.5}
+.hw{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--ln)}h3+.hw{border:0;padding-top:0}.hw>i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--m);color:#fff;font-style:normal;font-weight:700;font-size:15px;line-height:26px;text-align:center;margin-top:3px}.hw p{line-height:1.8}.hw.t2 p{line-height:2.5}.hw small{display:block;margin-top:3px}.hw~.cd{margin:10px 0 0}.k-f>.cd{margin:8px 0 0}
+.f2.sh{display:grid;grid-template-columns:88px minmax(0,1fr);gap:0 10px;align-items:center;min-height:48px;padding:8px 0}.f2.sh b{margin:0;font-size:14px;line-height:1.4}.f2.sh>div{font-size:16px;line-height:1.6}
+.l2{display:block;margin-top:5px}.f2:not(.sh) b br{display:none}
+.f2 b small{margin-left:8px;font-size:14px;font-weight:400}.f2.sh b small{display:block;margin:0}
+.t .f2.sh:not(.see)::after{left:98px;bottom:4px}
+@media(max-width:699px){.fd{display:none}}
+article>header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 10px;padding:8px 12px}article>header>div:nth-child(2){display:contents}.no{width:36px;height:36px;line-height:36px;font-size:19px;border-radius:9px;grid-row:1/3}header p{font-size:13px;align-self:center}article h2{font-size:18px;grid-area:2/2}header .mk{grid-area:2/3;margin:0;align-self:center;justify-self:end}article>header .tags{grid-area:1/3;justify-self:end;flex-direction:row;gap:6px;font-size:12.5px;line-height:18px;align-items:center}.solo{margin-top:12px}
+@media(max-width:375px){.f2.sh{grid-template-columns:84px minmax(0,1fr);gap:0 8px}.f2.sh>div{font-size:15px}}
+@media(max-width:350px){main{padding:8px}.bx{padding:14px 12px}.f2>div{font-size:15.5px}}
+@media(min-width:700px){
+article .lg{grid-template-columns:auto auto;justify-content:space-between;padding:14px 20px}
+main{padding:16px 24px 8px;max-width:1000px;margin:auto}
+article>header{padding:10px 18px;gap:0 14px}article>header .no{width:46px;height:46px;line-height:46px;font-size:23px}article h2{font-size:23px}article>header p{font-size:14px}article>header .tags{font-size:14px;gap:8px}
+.grid,.pn{margin-top:16px}.two{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:16px;align-items:start}.two .col{display:flex;flex-direction:column;gap:16px}.two .bx{order:0}
+.bx{padding:20px}.k-v{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px}.k-v h3{grid-column:span 3;justify-self:start;align-self:start}.v2 .k-v{grid-template-columns:repeat(2,minmax(0,1fr))}.v2 .k-v h3{grid-column:span 2}.vv,h3+.vv{border:0}
+.grid:not(.two)>.k-f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.grid:not(.two)>.k-f h3{grid-column:span 2;justify-self:start;align-self:start}.grid:not(.two)>.k-f .f2:nth-child(3){border:0}.grid:not(.two)>.k-f .f2:nth-last-child(2):nth-child(even){padding-bottom:0}
+footer{max-width:1000px;margin:auto;padding:12px 28px}.how{grid-template-columns:repeat(3,auto);justify-content:space-between;padding:14px 20px}.vv{flex-wrap:nowrap}dialog{margin:auto}.dlist .ul.on{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}.dlist .ul::before{grid-column:1/-1}.dlist a{font-size:15px}}
+@media(min-width:1140px){
+body{padding:0 0 0 272px;font-size:18px}.dock{display:none}.side{display:block;position:fixed;left:0;top:0;bottom:0;width:272px;background:#fff;border-right:1px solid var(--ln);padding:16px 10px;overflow:auto}.side h1{font-size:19px;padding:0 8px 8px}.side .us button{min-height:38px;padding:0 4px;font-size:15px}.side .us button b{width:19px}.side .list a{min-height:36px;font-size:15px}
+main,footer{max-width:1120px;padding-left:32px;padding-right:32px}.grid,.pn{margin-top:20px}.two,.two .col{gap:20px}.bx{padding:22px 24px}.f2{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center}.f2 b{margin:0}.f2>div{font-size:18px}
+.t .f2:not(.see)::after{left:104px}
+.f2.sh{grid-template-columns:104px minmax(0,1fr);gap:0}.f2.sh b{font-size:15px}.f2.sh>div{font-size:18px}.t .f2.sh:not(.see)::after{left:104px}
+.grid:not(.two)>.k-f .f2{display:block}.grid:not(.two)>.k-f .f2 b{margin-bottom:3px}.grid:not(.two)>.k-f .f2 b small{display:inline;margin-left:8px}.grid:not(.two)>.k-f .f2.sh .oa{display:inline-block;margin:0 0 0 7px}.t .grid:not(.two)>.k-f .f2:not(.see)::after{left:0}}
+main{touch-action:pan-y pinch-zoom}
+@media(prefers-reduced-motion:no-preference){#xd[open]{animation:up .2s ease-out}@keyframes up{from{transform:translateY(40px);opacity:.3}}article{transition:transform .2s ease-out}.inr{animation:inr .22s ease-out}.inl{animation:inl .22s ease-out}
+@keyframes inr{from{transform:translateX(60px);opacity:.2}}@keyframes inl{from{transform:translateX(-60px);opacity:.2}}}
+@media print{.pn,.dock,.side,.chg,.dl,footer{display:none}body{padding:0;background:#fff}.js article{display:block;break-after:page}}
+</style></head><body>
+<aside class="side"><h1>高中數學公式地圖</h1><div class="us" role="group" aria-label="選單元"><button type="button" data-u="1"><b>1</b>數與式</button><button type="button" data-u="2"><b>2</b>直線與圓</button><button type="button" data-u="3"><b>3</b>多項式</button><button type="button" data-u="4"><b>4</b>數列與級數</button><button type="button" data-u="5"><b>5</b>排列組合</button><button type="button" data-u="6"><b>6</b>機率</button><button type="button" data-u="7"><b>7</b>數據分析</button><button type="button" data-u="8"><b>8</b>三角比</button><button type="button" data-u="9"><b>9</b>三角函數</button><button type="button" data-u="10"><b>10</b>指對數函數</button><button type="button" data-u="11"><b>11</b>平面向量</button><button type="button" data-u="12"><b>12</b>空間向量</button><button type="button" data-u="13"><b>13</b>平面與直線</button><button type="button" data-u="14"><b>14</b>矩陣</button><button type="button" data-u="15"><b>15</b>數B補充</button><button type="button" data-u="16"><b>附</b>附錄</button></div><nav class="list" aria-label="主題"><div class="ul" data-u="1" data-t="1 數與式"><a href="#u1-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u1-2"><b>2</b><span>絕對值與距離</span></a><a href="#u1-3"><b>3</b><span>絕對值方程式與不等式</span></a><a href="#u1-4"><b>4</b><span>指數律</span></a><a href="#u1-5"><b>5</b><span>常用對數與算幾不等式</span></a><a href="#u1-6"><b>6</b><span>有理數與立方根式</span></a></div><div class="ul" data-u="2" data-t="2 直線與圓"><a href="#u2-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u2-2"><b>2</b><span>斜率與直線方程式</span></a><a href="#u2-3"><b>3</b><span>平行、垂直與距離</span></a><a href="#u2-4"><b>4</b><span>二元一次不等式</span></a><a href="#u2-5"><b>5</b><span>圓方程式</span></a><a href="#u2-6"><b>6</b><span>點與圓、圓與圓</span></a><a href="#u2-7"><b>7</b><span>圓與直線</span></a><a href="#u2-8"><b>8</b><span>圓的切線</span></a></div><div class="ul" data-u="3" data-t="3 多項式"><a href="#u3-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u3-2"><b>2</b><span>除法原理與綜合除法</span></a><a href="#u3-3"><b>3</b><span>餘式定理與因式定理</span></a><a href="#u3-4"><b>4</b><span>二次函數</span></a><a href="#u3-5"><b>5</b><span>判別式、根與係數</span></a><a href="#u3-6"><b>6</b><span>三次函數的對稱中心</span></a><a href="#u3-7"><b>7</b><span>三次圖形與一次近似</span></a><a href="#u3-8"><b>8</b><span>多項式不等式</span></a></div><div class="ul" data-u="4" data-t="4 數列與級數"><a href="#u4-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u4-2"><b>2</b><span>等差數列與級數</span></a><a href="#u4-3"><b>3</b><span>等比數列與級數</span></a><a href="#u4-4"><b>4</b><span>遞迴與求和</span></a></div><div class="ul" data-u="5" data-t="5 排列組合"><a href="#u5-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u5-2"><b>2</b><span>計數與取捨原理</span></a><a href="#u5-3"><b>3</b><span>排列</span></a><a href="#u5-4"><b>4</b><span>組合</span></a><a href="#u5-5"><b>5</b><span>選取與分配</span></a></div><div class="ul" data-u="6" data-t="6 機率"><a href="#u6-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u6-2"><b>2</b><span>古典機率與性質</span></a><a href="#u6-3"><b>3</b><span>期望值</span></a><a href="#u6-4"><b>4</b><span>條件機率</span></a><a href="#u6-5"><b>5</b><span>獨立事件</span></a><a href="#u6-6"><b>6</b><span>全機率與貝氏定理</span></a></div><div class="ul" data-u="7" data-t="7 數據分析"><a href="#u7-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u7-2"><b>2</b><span>平均數與百分位數</span></a><a href="#u7-3"><b>3</b><span>標準差與標準化</span></a><a href="#u7-4"><b>4</b><span>相關係數</span></a><a href="#u7-5"><b>5</b><span>迴歸直線</span></a></div><div class="ul" data-u="8" data-t="8 三角比"><a href="#u8-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u8-2"><b>2</b><span>三角比定義與關係</span></a><a href="#u8-3"><b>3</b><span>斜率、單位圓與極坐標</span></a><a href="#u8-4"><b>4</b><span>三角形面積</span></a><a href="#u8-5"><b>5</b><span>正弦定理</span></a><a href="#u8-6"><b>6</b><span>餘弦定理</span></a></div><div class="ul" data-u="9" data-t="9 三角函數"><a href="#u9-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u9-2"><b>2</b><span>弧度與扇形</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u9-3"><b>3</b><span>三角函數圖形</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u9-4"><b>4</b><span>平移伸縮與週期現象</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u9-5"><b>5</b><span>和差角公式</span></a><a href="#u9-6"><b>6</b><span>倍角與半角</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u9-7"><b>7</b><span>疊合與方程式</span><span class="lk" style="font-size:9.5pt">A必看</span></a></div><div class="ul" data-u="10" data-t="10 指對數函數"><a href="#u10-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u10-2"><b>2</b><span>對數律</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u10-3"><b>3</b><span>指對數函數圖形</span></a><a href="#u10-4"><b>4</b><span>方程式與大小比較</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u10-5"><b>5</b><span>成長衰退與對數尺度</span><span class="lk" style="font-size:9.5pt">B必看</span></a></div><div class="ul" data-u="11" data-t="11 平面向量"><a href="#u11-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u11-2"><b>2</b><span>加減與係數積</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u11-3"><b>3</b><span>線性組合與分點</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u11-4"><b>4</b><span>內積、夾角與垂直</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u11-5"><b>5</b><span>正射影與柯西不等式</span></a><a href="#u11-6"><b>6</b><span>行列式與面積</span></a></div><div class="ul" data-u="12" data-t="12 空間向量"><a href="#u12-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u12-2"><b>2</b><span>空間坐標與距離</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u12-3"><b>3</b><span>內積與柯西不等式</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u12-4"><b>4</b><span>外積與面積</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u12-5"><b>5</b><span>三階行列式與體積</span><span class="lk" style="font-size:9.5pt">A必看</span></a></div><div class="ul" data-u="13" data-t="13 空間中的平面與直線"><a href="#u13-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u13-2"><b>2</b><span>空間中的線面關係</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u13-3"><b>3</b><span>平面方程式</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u13-4"><b>4</b><span>空間中的距離</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u13-5"><b>5</b><span>空間直線</span><span class="lk" style="font-size:9.5pt">A必看</span></a></div><div class="ul" data-u="14" data-t="14 矩陣"><a href="#u14-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u14-2"><b>2</b><span>線性方程組</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u14-3"><b>3</b><span>矩陣的運算</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u14-4"><b>4</b><span>反方陣</span></a><a href="#u14-5"><b>5</b><span>線性變換</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u14-6"><b>6</b><span>轉移矩陣</span></a></div><div class="ul" data-u="15" data-t="15 數B補充"><a href="#u15-1"><b>1</b><span>地球經緯度</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u15-2"><b>2</b><span>圓錐截痕</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u15-3"><b>3</b><span>單點透視</span><span class="lk" style="font-size:9.5pt">B必看</span></a></div><div class="ul" data-u="16" data-t="附錄"><a href="#u16-1"><b>1</b><span>手寫題示範</span></a><a href="#u16-2"><b>2</b><span>國中會用到的</span></a></div></nav></aside>
+<main><div id="wait" role="status"><p id="waitp">載入中…</p><button type="button" id="again" hidden>再試一次</button></div><noscript>這個網頁要開啟 JavaScript 才能看。</noscript></main>
+<footer>公式名稱有底線的，點了會看到圖和說明。按公式旁邊的「遮住公式」可以自我測驗，點一下就看答案。圖表和短例可以按「換數字」換一組。手機和平板可以左右滑換張。</footer>
+<div class="dock"><button type="button" id="prev" aria-label="上一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="toc" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span></span></button><button type="button" id="next" aria-label="下一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt">高中數學公式地圖</h2><button type="button" id="close">關閉</button></div><div class="us" role="group" aria-label="選單元"><button type="button" data-u="1"><b>1</b>數與式</button><button type="button" data-u="2"><b>2</b>直線與圓</button><button type="button" data-u="3"><b>3</b>多項式</button><button type="button" data-u="4"><b>4</b>數列與級數</button><button type="button" data-u="5"><b>5</b>排列組合</button><button type="button" data-u="6"><b>6</b>機率</button><button type="button" data-u="7"><b>7</b>數據分析</button><button type="button" data-u="8"><b>8</b>三角比</button><button type="button" data-u="9"><b>9</b>三角函數</button><button type="button" data-u="10"><b>10</b>指對數函數</button><button type="button" data-u="11"><b>11</b>平面向量</button><button type="button" data-u="12"><b>12</b>空間向量</button><button type="button" data-u="13"><b>13</b>平面與直線</button><button type="button" data-u="14"><b>14</b>矩陣</button><button type="button" data-u="15"><b>15</b>數B補充</button><button type="button" data-u="16"><b>附</b>附錄</button></div><nav class="list dlist" aria-label="目錄"><div class="ul" data-u="1" data-t="1 數與式"><a href="#u1-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u1-2"><b>2</b><span>絕對值與距離</span></a><a href="#u1-3"><b>3</b><span>絕對值方程式與不等式</span></a><a href="#u1-4"><b>4</b><span>指數律</span></a><a href="#u1-5"><b>5</b><span>常用對數與算幾不等式</span></a><a href="#u1-6"><b>6</b><span>有理數與立方根式</span></a></div><div class="ul" data-u="2" data-t="2 直線與圓"><a href="#u2-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u2-2"><b>2</b><span>斜率與直線方程式</span></a><a href="#u2-3"><b>3</b><span>平行、垂直與距離</span></a><a href="#u2-4"><b>4</b><span>二元一次不等式</span></a><a href="#u2-5"><b>5</b><span>圓方程式</span></a><a href="#u2-6"><b>6</b><span>點與圓、圓與圓</span></a><a href="#u2-7"><b>7</b><span>圓與直線</span></a><a href="#u2-8"><b>8</b><span>圓的切線</span></a></div><div class="ul" data-u="3" data-t="3 多項式"><a href="#u3-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u3-2"><b>2</b><span>除法原理與綜合除法</span></a><a href="#u3-3"><b>3</b><span>餘式定理與因式定理</span></a><a href="#u3-4"><b>4</b><span>二次函數</span></a><a href="#u3-5"><b>5</b><span>判別式、根與係數</span></a><a href="#u3-6"><b>6</b><span>三次函數的對稱中心</span></a><a href="#u3-7"><b>7</b><span>三次圖形與一次近似</span></a><a href="#u3-8"><b>8</b><span>多項式不等式</span></a></div><div class="ul" data-u="4" data-t="4 數列與級數"><a href="#u4-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u4-2"><b>2</b><span>等差數列與級數</span></a><a href="#u4-3"><b>3</b><span>等比數列與級數</span></a><a href="#u4-4"><b>4</b><span>遞迴與求和</span></a></div><div class="ul" data-u="5" data-t="5 排列組合"><a href="#u5-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u5-2"><b>2</b><span>計數與取捨原理</span></a><a href="#u5-3"><b>3</b><span>排列</span></a><a href="#u5-4"><b>4</b><span>組合</span></a><a href="#u5-5"><b>5</b><span>選取與分配</span></a></div><div class="ul" data-u="6" data-t="6 機率"><a href="#u6-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u6-2"><b>2</b><span>古典機率與性質</span></a><a href="#u6-3"><b>3</b><span>期望值</span></a><a href="#u6-4"><b>4</b><span>條件機率</span></a><a href="#u6-5"><b>5</b><span>獨立事件</span></a><a href="#u6-6"><b>6</b><span>全機率與貝氏定理</span></a></div><div class="ul" data-u="7" data-t="7 數據分析"><a href="#u7-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u7-2"><b>2</b><span>平均數與百分位數</span></a><a href="#u7-3"><b>3</b><span>標準差與標準化</span></a><a href="#u7-4"><b>4</b><span>相關係數</span></a><a href="#u7-5"><b>5</b><span>迴歸直線</span></a></div><div class="ul" data-u="8" data-t="8 三角比"><a href="#u8-1"><b>1</b><span>必背公式與目錄</span></a><a href="#u8-2"><b>2</b><span>三角比定義與關係</span></a><a href="#u8-3"><b>3</b><span>斜率、單位圓與極坐標</span></a><a href="#u8-4"><b>4</b><span>三角形面積</span></a><a href="#u8-5"><b>5</b><span>正弦定理</span></a><a href="#u8-6"><b>6</b><span>餘弦定理</span></a></div><div class="ul" data-u="9" data-t="9 三角函數"><a href="#u9-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u9-2"><b>2</b><span>弧度與扇形</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u9-3"><b>3</b><span>三角函數圖形</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u9-4"><b>4</b><span>平移伸縮與週期現象</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u9-5"><b>5</b><span>和差角公式</span></a><a href="#u9-6"><b>6</b><span>倍角與半角</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u9-7"><b>7</b><span>疊合與方程式</span><span class="lk" style="font-size:9.5pt">A必看</span></a></div><div class="ul" data-u="10" data-t="10 指對數函數"><a href="#u10-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u10-2"><b>2</b><span>對數律</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u10-3"><b>3</b><span>指對數函數圖形</span></a><a href="#u10-4"><b>4</b><span>方程式與大小比較</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u10-5"><b>5</b><span>成長衰退與對數尺度</span><span class="lk" style="font-size:9.5pt">B必看</span></a></div><div class="ul" data-u="11" data-t="11 平面向量"><a href="#u11-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u11-2"><b>2</b><span>加減與係數積</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u11-3"><b>3</b><span>線性組合與分點</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u11-4"><b>4</b><span>內積、夾角與垂直</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u11-5"><b>5</b><span>正射影與柯西不等式</span></a><a href="#u11-6"><b>6</b><span>行列式與面積</span></a></div><div class="ul" data-u="12" data-t="12 空間向量"><a href="#u12-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u12-2"><b>2</b><span>空間坐標與距離</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u12-3"><b>3</b><span>內積與柯西不等式</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u12-4"><b>4</b><span>外積與面積</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u12-5"><b>5</b><span>三階行列式與體積</span><span class="lk" style="font-size:9.5pt">A必看</span></a></div><div class="ul" data-u="13" data-t="13 空間中的平面與直線"><a href="#u13-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u13-2"><b>2</b><span>空間中的線面關係</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u13-3"><b>3</b><span>平面方程式</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u13-4"><b>4</b><span>空間中的距離</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u13-5"><b>5</b><span>空間直線</span><span class="lk" style="font-size:9.5pt">A必看</span></a></div><div class="ul" data-u="14" data-t="14 矩陣"><a href="#u14-1"><b>1</b><span>必背公式與目錄</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u14-2"><b>2</b><span>線性方程組</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u14-3"><b>3</b><span>矩陣的運算</span><span class="lk" style="font-size:9.5pt">AB必看</span></a><a href="#u14-4"><b>4</b><span>反方陣</span></a><a href="#u14-5"><b>5</b><span>線性變換</span><span class="lk" style="font-size:9.5pt">A必看</span></a><a href="#u14-6"><b>6</b><span>轉移矩陣</span></a></div><div class="ul" data-u="15" data-t="15 數B補充"><a href="#u15-1"><b>1</b><span>地球經緯度</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u15-2"><b>2</b><span>圓錐截痕</span><span class="lk" style="font-size:9.5pt">B必看</span></a><a href="#u15-3"><b>3</b><span>單點透視</span><span class="lk" style="font-size:9.5pt">B必看</span></a></div><div class="ul" data-u="16" data-t="附錄"><a href="#u16-1"><b>1</b><span>手寫題示範</span></a><a href="#u16-2"><b>2</b><span>國中會用到的</span></a></div></nav></dialog>
+<dialog id="xd" aria-labelledby="xt"><div class="dh"><h2 id="xt"></h2><button type="button" id="xc">關閉</button></div><div class="xb" id="xb"></div></dialog>
+<script>
+{
+// 每個單元的內容放在 unit/N.json（web.py 產生），第一次翻到那個單元才載入；U 記每單元的張數、網址字首和內容版本
+const U={"1":{"t":"數與式","h":"u1-","n":6,"m":true,"v":"ef557a06b3344e54","x":"ca7cb0caae4efafe"},"2":{"t":"直線與圓","h":"u2-","n":8,"m":true,"v":"24be250492426d51","x":"a35ba9293ebc1196"},"3":{"t":"多項式","h":"u3-","n":8,"m":true,"v":"73dd4e513db3a69d","x":"6b579cb86d5c9a5a"},"4":{"t":"數列與級數","h":"u4-","n":4,"m":true,"v":"7f674b7fab82d3ef","x":"3a93fb5e9928cf15"},"5":{"t":"排列組合","h":"u5-","n":5,"m":true,"v":"b643242ab15c3c8c","x":"f08811a297e796ff"},"6":{"t":"機率","h":"u6-","n":6,"m":true,"v":"2701b53d67a5f89c","x":"dad5ee4e835c9807"},"7":{"t":"數據分析","h":"u7-","n":5,"m":true,"v":"c9952a411a0bf18b","x":"c662226d18524b8d"},"8":{"t":"三角比","h":"u8-","n":6,"m":true,"v":"493c0a7f0f47a271","x":"746c002fd048a671"},"9":{"t":"三角函數","h":"u9-","n":7,"m":true,"v":"49255e72e6dd0d45","x":"c928075ad496b36d"},"10":{"t":"指對數函數","h":"u10-","n":5,"m":true,"v":"5aad8ab1d526f272","x":"1bea79176d60bb7c"},"11":{"t":"平面向量","h":"u11-","n":6,"m":true,"v":"9964668153f64167","x":"0021ff2dbc1cf554"},"12":{"t":"空間向量","h":"u12-","n":5,"m":true,"v":"f03aba535af9b6c0","x":"84ff91d72fb10ca8"},"13":{"t":"空間中的平面與直線","h":"u13-","n":5,"m":true,"v":"a1cedaa8135ad581","x":"34ca242f06d1b008"},"14":{"t":"矩陣","h":"u14-","n":6,"m":true,"v":"f038b077361ecf42","x":"e0dab83f58d6c7b5"},"15":{"t":"數B補充","h":"u15-","n":3,"m":false,"v":"5112da47ebd0cd03","x":"50a7d2f0e9998c29"},"16":{"t":"附錄","h":"u16-","n":2,"m":false,"v":"61626c662bffd27b","x":"a7b255b7ac7270e6"}};
+const $=i=>document.getElementById(i),root=document.documentElement,main=document.querySelector('main'),wait=$('wait'),links=[...document.querySelectorAll('.list a')],ubtn=[...document.querySelectorAll('.us button')],lists=[...document.querySelectorAll('.ul')],dlg=$('dlg');
+root.classList.add('js');
+const L={},busy={};let cur=0,dir=0,arts=[],turn=0,un='1';
+const idOf=(u,n)=>U[u].h+n;
+// 舊網址（第一單元以前是 #map-N）接到現在放那個主題的頁
+const OLD={'map-1':'u1-1','map-2':'u1-6','map-3':'u1-2','map-4':'u1-3','map-5':'u1-4','map-6':'u1-5','map-7':'u1-5','map-8':'u1-6','map-9':'u1-4','map-10':'u1-5','u2-9':'u2-6','u2-10':'u2-7','u2-11':'u2-8'};
+function where(){
+  let id=location.hash.slice(1);
+  if(OLD[id]){id=OLD[id];history.replaceState(null,'','#'+id)}
+  const m=/^u(\d+)-(\d+)$/.exec(id),u=m?m[1]:'1',n=m?+m[2]:1;
+  return U[u]&&n>=1&&n<=U[u].n&&(!m||idOf(u,n)===id)?[u,n]:['1',1];
+}
+function load(u){
+  return busy[u]||(busy[u]=(async()=>{
+    const c=new AbortController(),t=setTimeout(()=>c.abort(),30000);
+    try{
+      const r=await fetch('unit/'+u+'.json',{cache:'no-cache',signal:c.signal});if(!r.ok)throw{code:'load'};
+      const j=await r.json();if(j.v!==U[u].v)throw{code:'old'};
+      const d=document.createElement('div');d.innerHTML=j.d;document.body.prepend(d.firstElementChild);
+      main.insertAdjacentHTML('beforeend',j.h);
+      L[u]=[...main.querySelectorAll('article[data-u="'+u+'"]')];L[u].forEach(wire);
+    }catch(e){delete busy[u];throw e}finally{clearTimeout(t)}
+  })());
+}
+async function show(first){
+  const my=++turn,[u,n]=where();
+  un=u;cur=n-1;root.dataset.u=u;pick(u);
+  links.forEach(c=>c.getAttribute('href')==='#'+idOf(u,n)?c.setAttribute('aria-current','page'):c.removeAttribute('aria-current'));
+  $('toc').lastElementChild.textContent=U[u].t+'　'+n+' / '+U[u].n;$('toc').setAttribute('aria-label','目錄，'+U[u].t+'第 '+n+' 張，共 '+U[u].n+' 張');
+  $('prev').disabled=!near(-1);$('next').disabled=!near(1);
+  if(dlg.open)shut();if(xd.open)xd.close();
+  if(!L[u]){
+    arts=[];main.querySelectorAll('article.on').forEach(a=>a.classList.remove('on'));
+    wait.hidden=false;wait.dataset.u=u;$('again').hidden=true;$('waitp').textContent='「'+U[u].t+'」載入中…';
+    try{await load(u)}catch(e){
+      if(my!==turn)return;
+      dir=0;$('waitp').textContent=e&&e.code==='old'?'網頁剛更新過，請重新整理再看。':'「'+U[u].t+'」沒有載入，請確認網路後再試一次。';
+      $('again').hidden=!!(e&&e.code==='old');return;
+    }
+    if(my!==turn)return;
+  }
+  wait.hidden=true;arts=L[u];
+  const el=arts[cur];
+  main.querySelectorAll('article').forEach(a=>{a.classList.toggle('on',a===el);a.style.transform=a.style.transition='';a.classList.remove('inr','inl')});
+  if(dir)el.classList.add(dir>0?'inr':'inl');
+  dir=0;
+  if(!first||location.hash)window.scrollTo(0,0);
+  // 在單元的頭尾先載入隔壁單元，滑過去不用等
+  for(const d of[1,-1]){const t=near(d);if(t&&t[0]!==u)load(t[0]).catch(()=>{})}
+}
+$('again').addEventListener('click',()=>show(false));
+// 目錄裡換單元：手機先換清單讓人挑，電腦側欄直接到那個單元的總覽
+function pick(u){lists.forEach(l=>l.classList.toggle('on',l.dataset.u===u));ubtn.forEach(b=>b.setAttribute('aria-pressed',b.dataset.u===u))}
+ubtn.forEach(b=>b.addEventListener('click',()=>{const u=b.dataset.u;if(b.closest('dialog')){pick(u);const l=dlg.querySelector('.ul.on');if(l.scrollIntoView)l.scrollIntoView({block:'nearest'})}else location.hash=idOf(u,1)}));
+function shut(){dlg.close?dlg.close():dlg.removeAttribute('open')}
+// 前後一張：單元的頭尾會接到前後單元
+const ORD=Object.keys(U);
+function near(d,u=un,n=cur+1){
+  const k=n+d;if(k>=1&&k<=U[u].n)return[u,k];
+  const v=ORD[ORD.indexOf(u)+d];return v?[v,d>0?1:U[v].n]:null;
+}
+function go(d){const t=near(d);if(t){dir=d;location.hash=idOf(...t)}}
+// 左右滑換張：先判斷是橫的才跟著手指動，直的照常捲動
+let sw=null;
+main.addEventListener('touchstart',e=>{
+  const p=e.touches[0],z=window.visualViewport?window.visualViewport.scale:1;
+  sw=null;
+  if(!arts[cur]||e.touches.length>1||z>1.05||dlg.open||p.clientX<20||p.clientX>window.innerWidth-20)return;
+  sw={x:p.clientX,y:p.clientY,t:e.timeStamp,dx:0,on:false};
+},{passive:true});
+main.addEventListener('touchmove',e=>{
+  if(!sw)return;
+  if(e.touches.length>1){back();return}
+  const p=e.touches[0],dx=p.clientX-sw.x,dy=p.clientY-sw.y;
+  if(!sw.on){
+    if(Math.abs(dy)>10&&Math.abs(dy)>=Math.abs(dx)){sw=null;return}
+    if(Math.abs(dx)<12||Math.abs(dx)<Math.abs(dy)*1.5)return;
+    sw.on=true;arts[cur].style.transition='none';
+  }
+  sw.dx=dx;
+  arts[cur].style.transform='translateX('+(near(dx<0?1:-1)?dx:dx*.2)+'px)';
+},{passive:true});
+function back(){
+  if(sw&&sw.on){arts[cur].style.transition='';arts[cur].style.transform=''}
+  sw=null;
+}
+main.addEventListener('touchend',e=>{
+  if(!sw)return;
+  const d=sw.dx<0?1:-1,far=Math.abs(sw.dx),fast=far/(e.timeStamp-sw.t||1)>.45;
+  if(sw.on&&near(d)&&(far>window.innerWidth*.25||(fast&&far>40))){sw=null;go(d)}else back();
+});
+main.addEventListener('touchcancel',back);
+function change(b){
+  const v=[...b.parentElement.querySelectorAll('.vs,.gs')],i=v.findIndex(x=>!x.hidden),n=v[(i+1)%v.length];
+  v[i].hidden=true;n.hidden=false;n.classList.remove('see');
+  if(root.classList.contains('t')&&n.classList.contains('vs'))label(n);
+}
+// 下載 PDF：檔案和網頁放在同一版，先核對 sha256 再交給使用者
+const saver=Promise.resolve({save:async({filename,data})=>{const l=document.createElement('a');l.href=URL.createObjectURL(data);l.download=filename;document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(l.href),6e4)}}),NO='這個畫面不能存檔，請用瀏覽器開這個網頁再下載。';
+function wireDl(box){
+  const b=box.querySelector('button'),p=box.querySelector('p');
+  saver.then(d=>{if(!d){b.hidden=true;p.textContent=NO}});
+  b.addEventListener('click',async()=>{
+  if(b.getAttribute('aria-busy')==='true')return;
+  b.setAttribute('aria-busy','true');p.textContent='準備檔案中…';
+  try{
+    const d=await saver;if(!d)throw{code:'unavailable'};
+    const r=await fetch(b.dataset.f,{cache:'no-cache'});if(!r.ok)throw{code:'load'};
+    const buf=await r.arrayBuffer(),h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',buf))].map(x=>x.toString(16).padStart(2,'0')).join('');
+    if(h!==b.dataset.h)throw{code:'old'};
+    await d.save({filename:b.dataset.n,data:new Blob([buf],{type:'application/pdf'})});
+    p.textContent='已交給瀏覽器儲存，這是目前最新的一份。';
+  }catch(e){
+    const c=e&&e.code;
+    p.textContent=c==='declined'?'沒有下載。要的話再按一次。':c==='rate_limited'?'前一次還沒處理完，等一下再按。':c==='old'?'PDF 剛更新過，請重新整理網頁再下載。':c==='load'||e instanceof TypeError?'檔案沒有讀到，請再按一次。':NO;
+  }
+  b.removeAttribute('aria-busy');
+  });
+}
+// 單元載入後才接上按鈕
+function wire(a){
+  // 電腦版下面的「上一張、下一張」在單元頭尾也接到前後單元
+  const pn=a.querySelector('.pn'),me=[a.dataset.u,+a.id.split('-')[1]];
+  for(const d of[-1,1]){const t=near(d,...me);if(!t||t[0]===me[0])continue;const l=document.createElement('a'),s=document.createElement('small');l.href='#'+idOf(...t);s.textContent=d>0?'下一個單元 →':'← 上一個單元';l.append(s,U[t[0]].t);(d>0?pn.lastElementChild:pn.firstElementChild).replaceWith(l)}
+  // 「遮住公式」放在公式標題旁，一按就對所有張有效
+  const f=a.querySelector('.k-f');
+  if(f&&f.querySelector('.f2')){const b=document.createElement('button');b.type='button';b.className='chg hid';mark(b);b.addEventListener('click',()=>test(!root.classList.contains('t')));f.querySelector('h3').append(b)}
+  a.querySelectorAll('.chg:not(.hid)').forEach(b=>b.addEventListener('click',()=>change(b)));
+  a.querySelectorAll('.dl').forEach(wireDl);
+  a.querySelectorAll('.xl').forEach(b=>b.addEventListener('click',()=>{if(!b.closest('.f2,.vs')||!root.classList.contains('t'))pop(b)}));
+  a.querySelectorAll('.f2,.vs').forEach(c=>{c.addEventListener('click',()=>flip(c));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){if(root.classList.contains('t')){e.preventDefault();flip(c)}}});if(root.classList.contains('t'))cover(c,true)});
+}
+$('prev').addEventListener('click',()=>go(-1));$('next').addEventListener('click',()=>go(1));
+$('toc').addEventListener('click',()=>{pick(root.dataset.u);dlg.showModal?dlg.showModal():dlg.setAttribute('open','');const c=dlg.querySelector('a[aria-current]');if(c&&c.scrollIntoView)c.scrollIntoView({block:'nearest'})});
+$('close').addEventListener('click',shut);
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('a'))shut()});
+// 說明視窗：公式名稱和學測題號（data-x）點了才載入 more/N.json。關掉後回到原來點的地方
+const xd=$('xd'),xb=$('xb'),XM={};let xf=null;
+function more(u){
+  return XM[u]||(XM[u]=(async()=>{
+    try{
+      const r=await fetch('more/'+u+'.json',{cache:'no-cache'});if(!r.ok)throw{code:'load'};
+      const j=await r.json();if(j.v!==U[u].x)throw{code:'old'};
+      const d=document.createElement('div');d.innerHTML=j.d;document.body.prepend(d.firstElementChild);
+      return j.h;
+    }catch(e){delete XM[u];throw e}
+  })());
+}
+async function pop(b){
+  const u=b.closest('article').dataset.u,t=b.cloneNode(true);t.querySelector('.xi').remove();
+  xf=b;xd.dataset.u=u;t.querySelectorAll('br').forEach(x=>x.remove());
+  const q=/^q(\d+)([AB])(\d+)$/.exec(b.dataset.x);$('xt').replaceChildren(...(q?[q[1]+' 學測數'+q[2]+' 第 '+q[3]+' 題']:t.childNodes));xb.innerHTML='<p role="status">載入中…</p>';
+  if(!xd.open)xd.showModal?xd.showModal():xd.setAttribute('open','');
+  try{const h=await more(u);if(xf===b)xb.innerHTML=h[b.dataset.x]}catch(e){
+    if(xf!==b)return;
+    const old=e&&e.code==='old';xb.innerHTML='<p role="status">'+(old?'網頁剛更新過，請重新整理再看。':'說明沒有載入，請確認網路後再試一次。')+'</p>'+(old?'':'<button type="button" class="xr">再試一次</button>');
+  }
+  xd.scrollTop=0;
+}
+$('xc').addEventListener('click',()=>xd.close());
+xd.addEventListener('click',e=>{
+  if(e.target===xd){xd.close();return}
+  if(e.target.closest('.xr'))pop(xf);
+  const s=e.target.closest('.sa');if(s){const a=s.nextElementSibling;a.hidden=!a.hidden;s.setAttribute('aria-expanded',!a.hidden);s.textContent=a.hidden?'看答案和詳解':'收起答案'}
+});
+xd.addEventListener('close',()=>{if(xd.open)return;const b=xf;xf=null;if(b&&b.isConnected&&b.closest('article.on'))b.focus({preventScroll:true})});
+function label(c){
+  if(c.classList.contains('see')){c.removeAttribute('aria-label');return}
+  const f=c.classList.contains('f2'),name=f?c.querySelector('b').textContent:'';
+  c.setAttribute('aria-label','看'+(f?name+'的公式':'解法'));
+}
+function cover(c,on){
+  c.querySelectorAll('.xl').forEach(b=>{b.tabIndex=on?-1:0});
+  c.classList.remove('see');if(on){c.tabIndex=0;c.setAttribute('role','button');label(c)}else{for(const a of['tabindex','role','aria-label'])c.removeAttribute(a)}
+}
+function mark(b){const on=root.classList.contains('t');b.setAttribute('aria-pressed',on);b.textContent=on?'結束自測':'遮住公式'}
+function test(on){
+  root.classList.toggle('t',on);main.querySelectorAll('.hid').forEach(mark);
+  main.querySelectorAll('.f2,.vs').forEach(c=>cover(c,on));
+}
+function flip(c){if(root.classList.contains('t')){c.classList.toggle('see');label(c)}}
+addEventListener('hashchange',()=>show(false));
+addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;
+  if(!dlg.open&&!xd.open)go(e.key==='ArrowRight'?1:-1);
+});
+show(true);
+}
+</script></body></html>
